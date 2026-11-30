@@ -1,0 +1,32 @@
+{
+  "name": "marketplace",
+  "owner": {
+    "name": "shinkm1104"
+  },
+  "metadata": {
+    "description": "Personal Claude plugin marketplace with every skill I use, grouped into four plugins",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "wiki-skills",
+      "source": "./plugins/wiki-skills",
+      "description": "Obsidian LLM wiki skills: save notes, answer from the wiki, health-check it, and plan the day"
+    },
+    {
+      "name": "received-skills",
+      "source": "./plugins/received-skills",
+      "description": "Productivity and engineering skills: ponytail, harness-loop-graph, feynman-junior, side-project-pm, ruthless-productivity-trainer, how, why, teach, impeccable"
+    },
+    {
+      "name": "career-skills",
+      "source": "./plugins/career-skills",
+      "description": "Hiring prep and simulation: resume and portfolio review and red team, interview and coding-test simulation, portfolio builder"
+    },
+    {
+      "name": "extra-skills",
+      "source": "./plugins/extra-skills",
+      "description": "Extra tools: agent-reach (web access), course-creator (adaptive courses), graphify (knowledge graphs)"
+    }
+  ]
+}

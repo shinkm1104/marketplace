@@ -1,0 +1,8 @@
+{
+  "name": "wiki-skills",
+  "version": "1.0.0",
+  "description": "Obsidian LLM wiki skills: save notes, answer from the wiki, health-check it, and plan the day",
+  "author": {
+    "name": "shinkm1104"
+  }
+}

@@ -1,11 +1,11 @@
 {
-  "name": "marketplace",
+  "name": "skm-marketplace",
   "owner": {
     "name": "shinkm1104"
   },
   "metadata": {
-    "description": "Personal Claude plugin marketplace with every skill I use, grouped into four plugins",
-    "version": "1.0.0"
+    "description": "Personal Claude plugin marketplace with every skill I use, grouped by purpose: wiki, coding, career, general",
+    "version": "2.0.0"
   },
   "plugins": [
     {
@@ -14,9 +14,9 @@
       "description": "Obsidian LLM wiki skills: save notes, answer from the wiki, health-check it, and plan the day"
     },
     {
-      "name": "received-skills",
-      "source": "./plugins/received-skills",
-      "description": "Productivity and engineering skills: ponytail, harness-loop-graph, feynman-junior, side-project-pm, ruthless-productivity-trainer, how, why, teach, impeccable, interview-me"
+      "name": "dev-skills",
+      "source": "./plugins/dev-skills",
+      "description": "Coding and engineering: simplest-solution coding, agent workflow harness, code explanation, frontend design polish, codebase knowledge graphs"
     },
     {
       "name": "career-skills",
@@ -24,9 +24,9 @@
       "description": "Hiring prep and simulation: resume and portfolio review and red team, interview and coding-test simulation, portfolio builder"
     },
     {
-      "name": "extra-skills",
-      "source": "./plugins/extra-skills",
-      "description": "Extra tools: agent-reach (web access), course-creator (adaptive courses), graphify (knowledge graphs)"
+      "name": "general-skills",
+      "source": "./plugins/general-skills",
+      "description": "General purpose: interviews that pin down intent, explanation checks, side-project review, blunt goal feedback, web access for agents, adaptive courses"
     }
   ]
 }

@@ -1,10 +1,8 @@
 {
   "name": "career-skills",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Hiring prep and simulation: resume and portfolio review and red team, interview and coding-test simulation, portfolio builder",
   "author": {
-    "name": "techeer-sv"
-  },
-  "homepage": "https://github.com/techeer-sv/Career-Skills",
-  "license": "MIT"
+    "name": "shinkm1104"
+  }
 }

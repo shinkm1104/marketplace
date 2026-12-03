@@ -1,19 +1,19 @@
-# marketplace
+# skm-marketplace
 
 [English](README.md) | **한국어**
 
-내가 쓰는 모든 스킬을 플러그인 4개로 묶은 개인 Claude 플러그인 마켓플레이스입니다.
+내가 쓰는 모든 스킬을 용도별 플러그인 4개(위키, 코딩, 취업, 범용)로 묶은 개인 Claude 플러그인 마켓플레이스입니다.
 한 번 추가해 두면 Claude 앱, Claude Code, 다른 컴퓨터에서 같은 스킬을 쓸 수 있습니다.
 
 ## 설치
 
 **Claude 앱 (웹, 데스크톱, 모바일)**
-Customize → Plugins → Add marketplace → `shinkm1104/marketplace`를 추가한 뒤 필요한 플러그인을 설치합니다.
+Customize → Plugins → Add marketplace → `shinkm1104/skm-marketplace`를 추가한 뒤 필요한 플러그인을 설치합니다.
 
 **Claude Code**
 ```
-/plugin marketplace add shinkm1104/marketplace
-/plugin install career-skills@marketplace
+/plugin marketplace add shinkm1104/skm-marketplace
+/plugin install career-skills@skm-marketplace
 ```
 
 **로컬 폴더 (플러그인을 쓰지 않는 Claude Code / Codex)**
@@ -22,7 +22,7 @@ Customize → Plugins → Add marketplace → `shinkm1104/marketplace`를 추가
 
 ## 플러그인
 
-### wiki-skills
+### wiki-skills — 위키용
 옵시디언 LLM 위키(볼트 `llm-wiki`)용 스킬입니다.
 
 | 스킬 | 하는 일 |
@@ -32,25 +32,18 @@ Customize → Plugins → Add marketplace → `shinkm1104/marketplace`를 추가
 | wiki-check | 건강 점검: 고아 노트, 깨진 링크, 출처 없는 수치, 이름 규칙 위반 |
 | morning-plan | 오늘의 데일리 플랜을 `03_기록`에 작성 |
 
-### received-skills
-범용 생산성·엔지니어링 스킬입니다.
-
+### dev-skills — 코딩용
 | 스킬 | 하는 일 |
 |---|---|
 | ponytail | 동작하는 가장 단순한 해법을 강제(YAGNI), lite / full / ultra |
 | harness-loop-graph | 근거 기반 완료 확인을 갖춘 Harness-Loop-Graph 에이전트 워크플로우를 설치 |
-| feynman-junior | 호기심 많은 후배 개발자 페르소나로 내 설명의 빈틈을 확인 |
-| side-project-pm | 사이드 프로젝트 아이디어·PRD·출시를 사업 관점에서 점검 |
-| ruthless-productivity-trainer | 목표·우선순위·실행 계획에 대한 직설적이고 정확한 피드백 |
 | how | 코드가 어떻게 동작하는지, 무엇이 어디에 있어야 하는지 설명 |
 | why | 코드·이슈·문서에서 설계 근거와 이력을 찾아냄 |
 | teach | `how`와 `why`를 합쳐 하나의 쉬운 설명으로 제공 |
 | impeccable | 프론트엔드 디자인 비평·감사·다듬기 (명령 23개) |
-| interview-me | 추측을 붙여 한 번에 질문 하나씩 물어 진짜 의도를 확정하고, 이력서·면접용 경험도 끌어내는 인터뷰어 (addyosmani/agent-skills 한국어 채용본) |
+| graphify | 코드베이스나 문서를 질의 가능한 지식 그래프로 변환 |
 
-### career-skills
-채용 준비와 시뮬레이션 스킬로, [techeer-sv/Career-Skills](https://github.com/techeer-sv/Career-Skills)(MIT)에서 가져왔습니다.
-
+### career-skills — 취업용
 | 스킬 | 하는 일 |
 |---|---|
 | hiring-prep-doc-feedback | 이력서·자소서·포트폴리오에 대한 리서치 기반 피드백 |
@@ -66,21 +59,23 @@ Customize → Plugins → Add marketplace → `shinkm1104/marketplace`를 추가
 | kevin-feedback | 고정된 리뷰어 말투로 이력서 피드백 |
 | portfolio-build | 이력서·PDF·이미지로 HTML 슬라이드 포트폴리오를 제작 |
 
-### extra-skills
+### general-skills — 범용
 | 스킬 | 하는 일 |
 |---|---|
+| interview-me | 추측을 붙여 한 번에 질문 하나씩 물어 진짜 의도를 확정하고, 이력서·면접용 경험도 끌어내는 인터뷰어 |
+| feynman-junior | 호기심 많은 후배 개발자 페르소나로 내 설명의 빈틈을 확인 |
+| side-project-pm | 사이드 프로젝트 아이디어·PRD·출시를 사업 관점에서 점검 |
+| ruthless-productivity-trainer | 목표·우선순위·실행 계획에 대한 직설적이고 정확한 피드백 |
 | agent-reach | 에이전트가 웹 플랫폼과 세션에 접근하게 함 |
 | course-creator | 튜터 루프를 갖춘 적응형 학습 코스를 생성·진행 |
-| graphify | 코드베이스나 문서를 질의 가능한 지식 그래프로 변환 |
 
 ## 스킬 추가
-1. 스킬 폴더를 `plugins/<플러그인>/skills/<스킬 이름>/`에 넣습니다(`SKILL.md` 필수).
-2. 해당 플러그인의 `.claude-plugin/plugin.json`에서 `version`을 올립니다.
-3. push한 뒤 앱에서 마켓플레이스를 업데이트합니다(또는 `/plugin marketplace update marketplace`).
+1. 용도(위키 / 코딩 / 취업 / 범용)에 맞는 플러그인을 골라 `plugins/<플러그인>/skills/<스킬 이름>/`에 스킬 폴더를 넣습니다(`SKILL.md` 필수).
+2. 설명과 분류를 기존 스킬들과 어울리게 맞추고, 두 README에 모두 적습니다.
+3. 해당 플러그인의 `.claude-plugin/plugin.json`에서 `version`을 올립니다.
+4. push한 뒤 앱에서 마켓플레이스를 업데이트합니다(또는 `/plugin marketplace update skm-marketplace`).
 
 ## 참고
-- interview-me는 addyosmani/agent-skills(MIT)를 바탕으로 한국어로 옮기고 이력서·면접 소재용 모드를 추가했습니다.
-- 외부 스킬은 원래 라이선스를 유지합니다(각 스킬 폴더와 `plugins/career-skills/LICENSE` 참고).
 - career-skills: 공통 `hiring-common/` 폴더를 각 hiring-* 스킬에 복사해 플러그인 안에서 경로가 풀리도록 했습니다.
 - impeccable: macOS 바이너리(`scripts/bin/darwin-arm64`)는 포함하지 않았습니다.
 - course-creator: `dogfood/` 예시 코스는 포함하지 않았습니다.

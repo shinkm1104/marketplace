@@ -1,8 +1,0 @@
-{
-  "name": "extra-skills",
-  "version": "1.0.0",
-  "description": "Extra tools: agent-reach (web access), course-creator (adaptive courses), graphify (knowledge graphs)",
-  "author": {
-    "name": "shinkm1104"
-  }
-}

@@ -1,5 +1,7 @@
 # marketplace
 
+**English** | [한국어](README.ko.md)
+
 A personal Claude plugin marketplace that bundles every skill I use into four plugins.
 Add it once and the same skills are available in the Claude app, Claude Code, and on any other machine.
 
@@ -44,6 +46,7 @@ General productivity and engineering skills.
 | why | Digs up design rationale and history from code, issues and docs |
 | teach | Combines `how` and `why` into one plain explanation |
 | impeccable | Frontend design critique, audit and polish (23 commands) |
+| interview-me | Interviews you one question at a time, with a guess attached, until your real intent is confirmed; also digs out resume and interview experience (Korean adaptation of addyosmani/agent-skills) |
 
 ### career-skills
 Hiring preparation and simulation, from [techeer-sv/Career-Skills](https://github.com/techeer-sv/Career-Skills) (MIT).
@@ -76,6 +79,7 @@ Hiring preparation and simulation, from [techeer-sv/Career-Skills](https://githu
 3. Push, then update the marketplace in the app (or `/plugin marketplace update marketplace`).
 
 ## Notes
+- interview-me is adapted from addyosmani/agent-skills (MIT), translated to Korean with a mode added for resume and interview material.
 - Third-party skills keep their original licenses (see each skill folder and `plugins/career-skills/LICENSE`).
 - career-skills: the shared `hiring-common/` folder is copied into each hiring-* skill so it resolves inside a plugin.
 - impeccable: the macOS binary (`scripts/bin/darwin-arm64`) is not included.
